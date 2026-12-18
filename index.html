@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CIIF Auto Details — Mobile Detailing | Clarksville, TN</title>
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="Professional mobile auto detailing in Clarksville, TN and surrounding areas. We come to you. Stage details, interior restoration, ceramic coatings.">
+<link rel="canonical" href="https://ciifautodetails.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ciifautodetails.com/">
+<meta property="og:title" content="CIIF Auto Details — Mobile Detailing | Clarksville, TN">
+<meta property="og:description" content="Professional mobile detailing that comes to you. Stage details, interior restoration, and ceramic protection in Clarksville, TN & surrounding areas.">
+<meta property="og:image" content="https://ciifautodetails.com/logo.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoWash",
+  "name": "CIIF Auto Details",
+  "url": "https://ciifautodetails.com/",
+  "telephone": "+1-931-561-1979",
+  "email": "ciifautodetails@gmail.com",
+  "description": "Mobile auto detailing serving Clarksville, TN and surrounding areas. Exterior washes, interior restoration, paint correction, and ceramic protection.",
+  "areaServed": ["Clarksville TN","Fort Campbell","Oak Grove KY","Sango","St. Bethlehem","Woodlawn","Adams TN"],
+  "priceRange": "$$",
+  "sameAs": ["https://www.instagram.com/ciifautodetails"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0b;
+  --bg2:#0f1012;
+  --bg3:#141518;
+  --line:#232529;
+  --text:#eceeef;
+  --muted:#8b8e94;
+  --silver:#cfd3d8;
+  --accent:#dfe2e6;
+  --accent-dim:#84878d;
+  --metal:linear-gradient(180deg,#f4f5f6 0%,#cfd3d8 45%,#a8acb2 55%,#e2e4e7 100%);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Space Grotesk',system-ui,sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:#fff;color:#000}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.mono{font-family:'Space Mono',monospace}
+a{color:inherit}
+
+/* ---------- NAV ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(10,10,11,.82);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.04em}
+.logo-badge{
+  width:34px;height:34px;border:1.5px solid var(--silver);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Space Mono',monospace;font-size:11px;font-weight:700;
+  letter-spacing:.05em;
+}
+/* AMG-style slashes in the badge */
+.logo-badge span{
+  display:block;width:100%;height:100%;
+  background:
+    repeating-linear-gradient(115deg,transparent 0 4px,rgba(200,204,209,.18) 4px 5px);
+}
+.logo-text{font-size:15px;text-transform:uppercase}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{
+  color:var(--muted);text-decoration:none;font-size:11px;
+  font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.2em;
+  transition:color .15s;
+}
+.nav-links a:hover{color:var(--text)}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:13px 26px;font-size:11px;font-weight:600;
+  font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.18em;
+  text-decoration:none;border:1px solid var(--silver);
+  color:#0a0a0b;background:var(--metal);cursor:pointer;
+  transition:filter .15s,background .15s,color .15s;
+}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line);filter:none}
+.btn.ghost:hover{border-color:var(--accent-dim);background:rgba(207,211,216,.04)}
+nav .btn{padding:9px 18px}
+.hamb{display:none;background:none;border:none;color:var(--text);font-size:22px;cursor:pointer}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:96vh;display:flex;flex-direction:column;justify-content:center;
+  padding:140px 0 80px;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 50% at 75% 30%,rgba(200,204,209,.06),transparent 60%),
+    repeating-linear-gradient(115deg,transparent 0 120px,rgba(200,204,209,.015) 120px 122px);
+  pointer-events:none;
+}
+.kicker{
+  font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.34em;
+  text-transform:uppercase;color:var(--accent-dim);margin-bottom:24px;
+  display:flex;align-items:center;gap:14px;
+}
+.kicker::before{
+  content:"";display:inline-block;width:28px;height:10px;
+  background:repeating-linear-gradient(115deg,var(--accent-dim) 0 3px,transparent 3px 7px);
+  opacity:.7;
+}
+.hero .kicker,.book-box .kicker{justify-content:flex-start}
+h1{
+  font-size:clamp(38px,6.6vw,72px);line-height:1.05;font-weight:400;
+  letter-spacing:.04em;text-transform:uppercase;max-width:16ch;
+}
+h1 .thin{color:var(--accent-dim);font-weight:300}
+.hero-sub{color:var(--muted);max-width:52ch;margin:28px 0 44px;font-size:17px;font-weight:400}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero-meta{
+  margin-top:72px;display:flex;gap:48px;flex-wrap:wrap;
+  font-family:'Space Mono',monospace;font-size:12px;color:var(--muted);
+  text-transform:uppercase;letter-spacing:.1em;
+}
+.hero-meta div{
+  border-left:1px solid var(--line);padding-left:18px;
+}
+.hero-meta div span{display:block;color:var(--accent-dim);font-size:10px;margin-bottom:6px;letter-spacing:.24em}
+
+/* ---------- SECTIONS ---------- */
+section{padding:110px 0;border-top:1px solid var(--line)}
+.sec-head{margin-bottom:56px}
+h2{font-size:clamp(24px,3.4vw,34px);text-transform:uppercase;letter-spacing:.14em;line-height:1.15;font-weight:400}
+.sec-sub{color:var(--muted);margin-top:14px;max-width:60ch;font-size:15px}
+
+/* ---------- SERVICES ---------- */
+.svc-group{margin-top:56px}
+.group-head{
+  font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.34em;
+  text-transform:uppercase;color:var(--accent-dim);margin-bottom:20px;
+  display:flex;align-items:center;gap:14px;
+}
+.group-head::before{
+  content:"";display:inline-block;width:18px;height:1px;background:var(--accent-dim);
+}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.svc{
+  background:linear-gradient(180deg,var(--bg2),rgba(15,16,18,.4));
+  border:1px solid var(--line);padding:40px 32px;
+  display:flex;flex-direction:column;transition:border-color .2s;
+  position:relative;
+}
+.svc::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(207,211,216,.35),transparent);
+  opacity:0;transition:opacity .2s;
+}
+.svc:hover{border-color:#3a3d42}
+.svc:hover::before{opacity:1}
+.svc-tag{
+  font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.3em;
+  text-transform:uppercase;color:var(--accent-dim);margin-bottom:16px;
+}
+.svc h3{font-size:20px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px;font-weight:500}
+.svc-desc{color:var(--muted);font-size:14px;margin-bottom:24px}
+.svc ul{list-style:none;margin-bottom:28px;font-size:13.5px;flex:1}
+.svc ul li{
+  padding:10px 0 10px 22px;position:relative;color:var(--silver);
+  border-bottom:1px solid var(--line);
+}
+.svc ul li::before{
+  content:"—";position:absolute;left:0;color:var(--accent-dim);
+}
+.price-table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:20px}
+.price-table th,.price-table td{
+  text-align:left;padding:8px 0;border-top:1px solid var(--line);
+}
+.price-table th{
+  font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--accent-dim);font-weight:400;border-top:none;
+}
+.price-table td:last-child,.price-table th:last-child{text-align:right;font-family:'Space Mono',monospace}
+.price-table td:last-child{color:var(--text);font-weight:700}
+.svc .btn{justify-content:center}
+
+/* ---------- QUOTE CARD ---------- */
+.quote-band{
+  margin-top:24px;background:var(--bg3);border:1px solid var(--line);
+  padding:44px 36px;display:flex;gap:32px;align-items:center;
+  justify-content:space-between;flex-wrap:wrap;
+  border-left:2px solid var(--accent-dim);
+}
+.quote-band h3{font-size:19px;text-transform:uppercase;margin-bottom:8px;letter-spacing:.08em;font-weight:500}
+.quote-band p{color:var(--muted);font-size:14px;max-width:56ch}
+
+/* ---------- GALLERY ---------- */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.g-ph{
+  aspect-ratio:4/3;background:var(--bg2);border:1px dashed var(--line);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;
+  color:var(--accent-dim);font-family:'Space Mono',monospace;font-size:11px;
+  text-transform:uppercase;letter-spacing:.12em;text-align:center;padding:16px;
+}
+.g-ph svg{opacity:.5}
+
+/* ---------- AREA ---------- */
+.area-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.tabs{
+  display:flex;flex-wrap:wrap;gap:10px;
+  border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:36px;
+}
+.tab-btn{
+  border:1px solid var(--line);padding:10px 20px;font-size:11px;
+  font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.16em;
+  color:var(--muted);background:transparent;cursor:pointer;transition:all .15s;
+}
+.tab-btn:hover{border-color:var(--accent-dim);color:var(--text)}
+.tab-btn.active{border-color:transparent;background:var(--metal);color:#0a0a0b;font-weight:600}
+.tab-panel{display:none}
+.tab-panel.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+.chip{
+  border:1px solid var(--line);padding:9px 20px;font-size:12px;
+  font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.12em;
+  color:var(--silver);background:transparent;transition:border-color .15s;
+}
+.chip:hover{border-color:var(--accent-dim)}
+.chip.home{border-color:var(--silver);color:#0a0a0b;background:var(--metal)}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:760px}
+details{border-bottom:1px solid var(--line)}
+summary{
+  list-style:none;cursor:pointer;padding:26px 0;font-size:15px;font-weight:500;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  text-transform:uppercase;letter-spacing:.1em;transition:color .15s;
+}
+summary:hover{color:#fff}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Space Mono',monospace;color:var(--accent-dim);font-size:20px}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);font-size:15px;padding:0 0 22px;max-width:64ch}
+
+/* ---------- BOOK ---------- */
+.book-box{
+  background:linear-gradient(180deg,var(--bg3),var(--bg2));
+  border:1px solid var(--line);padding:72px 40px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.book-box::before{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(115deg,transparent 0 90px,rgba(207,211,216,.02) 90px 92px);
+  pointer-events:none;
+}
+.book-box h2{margin-bottom:16px}
+.book-box p{color:var(--muted);margin-bottom:40px}
+.book-box .kicker{justify-content:center}
+.book-box .kicker::before{display:none}
+.book-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative}
+.contact-alt{
+  margin-top:28px;font-family:'Space Mono',monospace;font-size:13px;
+  color:var(--muted);letter-spacing:.05em;
+}
+.contact-alt a{color:var(--silver)}
+
+/* ---------- FOOTER ---------- */
+footer{
+  border-top:1px solid var(--line);padding:40px 0;
+  font-family:'Space Mono',monospace;font-size:12px;color:var(--accent-dim);
+  text-transform:uppercase;letter-spacing:.1em;
+}
+.foot-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+@media(max-width:720px){
+  .nav-links{
+    display:none;position:absolute;top:64px;left:0;right:0;
+    background:var(--bg);flex-direction:column;padding:24px;gap:20px;
+    border-bottom:1px solid var(--line);align-items:flex-start;
+  }
+  .nav-links.open{display:flex}
+  .hamb{display:block}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+  CIIF AUTO DETAILS — site config
+  ------------------------------------------------------------
+  TODO — swap these before going live:
+  1. LOGO     : replace the .logo-badge div in <nav> and the
+                <title> favicon with your logo image file.
+  2. BOOKING  : set BOOKING_URL in the <script> at the bottom
+                to your Square Appointments link
+                (looks like app.squareup.com/appointments/book/...)
+                Optional: paste Square's official embed widget
+                code inside the #booking section if you'd rather
+                have the calendar inline.
+  3. EMAIL    : replace your@email.com everywhere below.
+  ============================================================ -->
+
+<nav>
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" style="text-decoration:none">
+      <img src="logo-transparent.png" alt="CIIF Auto Details" style="height:34px;display:block">
+    </a>
+    <button class="hamb" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#gallery">Work</a>
+      <a href="#area">Service Area</a>
+      <a href="#faq">FAQ</a>
+      <a href="#booking" class="btn">Book a Detail</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="kicker">Mobile Detailing · Clarksville, TN</div>
+    <h1>We come to you.<br><span class="thin">Your car leaves better.</span></h1>
+    <p class="hero-sub">
+      Professional-grade detailing delivered to your driveway. From maintenance
+      washes to deep restoration and ceramic protection — no drop-offs, no
+      waiting rooms, no hassle.
+    </p>
+    <div class="hero-cta">
+      <a class="btn" href="#booking">Book a Detail →</a>
+      <a class="btn ghost" href="#services">See Packages</a>
+    </div>
+    <div class="hero-meta">
+      <div><span>Location</span>Clarksville + Surrounding</div>
+      <div><span>Service</span>Fully Mobile</div>
+      <div><span>Contact</span>Text / Email Preferred</div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Services</div>
+      <h2>Detailing Menu</h2>
+      <p class="sec-sub">Book the service that fits the car's condition. Performed at your location — home, office, wherever the car sits.</p>
+    </div>
+
+    <div class="tabs" id="svcTabs">
+      <button class="tab-btn active" data-tab="exterior">Exterior</button>
+      <button class="tab-btn" data-tab="interior">Interior</button>
+      <button class="tab-btn" data-tab="bundles">Bundles</button>
+      <button class="tab-btn" data-tab="addons">Add-Ons</button>
+    </div>
+
+    <div class="tab-content">
+
+      <div class="tab-panel active" data-tab="exterior">
+        <div class="svc-grid">
+          <div class="svc">
+            <div class="svc-tag">Exterior · 45–75 min</div>
+            <h3>Stage 1 Exterior Wash</h3>
+            <p class="svc-desc">Quick but thorough exterior refresh with sealant and wheel care.</p>
+            <ul>
+              <li>Foam cannon pre-soak &amp; careful hand wash</li>
+              <li>Hand towel-dried — no water spots</li>
+              <li>30-day spray ceramic sealant</li>
+              <li>Wheel face, barrel &amp; tire clean + tire shine</li>
+              <li>Exterior trim conditioning &amp; streak-free glass</li>
+            </ul>
+            <table class="price-table">
+              <tr><th>Vehicle</th><th>Start</th><th>Time</th></tr>
+              <tr><td>Sedan / Coupe</td><td>$55</td><td>45 min</td></tr>
+              <tr><td>Mid-Size SUV / Truck</td><td>$65</td><td>60 min</td></tr>
+              <tr><td>Full-Size / 3rd Row</td><td>$85</td><td>75 min</td></tr>
+            </table>
+            <a class="btn" href="#booking">Book Exterior Wash</a>
+          </div>
+
+          <div class="svc">
+            <div class="svc-tag">Exterior · 75–105 min</div>
+            <h3>Stage 2 Exterior Wash</h3>
+            <p class="svc-desc">Exterior restoration wash with decontamination and longer-lasting protection.</p>
+            <ul>
+              <li>Paint decontamination: iron remover + clay bar</li>
+              <li>6-month synthetic ceramic sealant</li>
+              <li>Wheel &amp; tire polish</li>
+              <li>Careful hand wash &amp; towel dry</li>
+              <li>Streak-free glass inside &amp; out</li>
+            </ul>
+            <table class="price-table">
+              <tr><th>Vehicle</th><th>Start</th><th>Time</th></tr>
+              <tr><td>Sedan / Coupe</td><td>$75</td><td>75 min</td></tr>
+              <tr><td>Mid-Size SUV / Truck</td><td>$90</td><td>90 min</td></tr>
+              <tr><td>Full-Size / 3rd Row</td><td>$110</td><td>105 min</td></tr>
+            </table>
+            <a class="btn" href="#booking">Book Stage 2 Exterior</a>
+          </div>
+
+          <div class="svc">
+            <div class="svc-tag">Exterior · Quote · up to ~8 hrs</div>
+            <h3>Stage 3 Exterior</h3>
+            <p class="svc-desc">Two-step machine paint correction + sealing. Scoped and quoted per vehicle.</p>
+            <ul>
+              <li>Full decon: iron remover + clay bar</li>
+              <li>Step 1 — Meguiar's Ultimate Compound (cut)</li>
+              <li>Step 2 — Meguiar's Ultimate Polish (refine)</li>
+              <li>Paint sealed same-day — never left unprotected</li>
+              <li>Multi-year ceramic options available</li>
+            </ul>
+            <table class="price-table">
+              <tr><th>Vehicle</th><th>Price</th></tr>
+              <tr><td colspan="2" style="text-align:center;color:var(--muted)">Priced by quote</td></tr>
+            </table>
+            <a class="btn" href="#booking">Request a Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab="interior">
+        <div class="svc-grid">
+          <div class="svc">
+            <div class="svc-tag">Interior · 75–105 min</div>
+            <h3>Dedicated Interior Refresh</h3>
+            <p class="svc-desc">Deep cabin restoration focused entirely on interior surfaces.</p>
+            <ul>
+              <li>High-powered vacuum + spot shampoo/extraction on fabric seats &amp; carpets</li>
+              <li>Steam sanitization on vents and consoles</li>
+              <li>Leather &amp; vinyl conditioning</li>
+              <li>UV protection on interior surfaces</li>
+              <li>Streak-free glass</li>
+            </ul>
+            <table class="price-table">
+              <tr><th>Vehicle</th><th>Price</th><th>Time</th></tr>
+              <tr><td>Sedan / Coupe</td><td>$120</td><td>75 min</td></tr>
+              <tr><td>Mid-Size SUV / Truck</td><td>$140</td><td>90 min</td></tr>
+              <tr><td>Full-Size / 3rd Row</td><td>$165</td><td>105 min</td></tr>
+            </table>
+            <a class="btn" href="#booking">Book Interior Refresh</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab="bundles">
+        <div class="svc-grid">
+          <div class="svc">
+            <div class="svc-tag">Bundle · 1.5–2.5 hrs</div>
+            <h3>Stage 1 Detail Package</h3>
+            <!-- duration: 90/120/150 min -->
+            <p class="svc-desc">Complete interior + exterior maintenance detail for regularly cared-for vehicles.</p>
+            <ul>
+              <li>Stage 1 exterior wash &amp; 30-day sealant</li>
+              <li>Wheel, barrel, tire &amp; trim detail</li>
+              <li>Interior blowout, vacuum &amp; dash/console wipe-down</li>
+              <li>Streak-free glass inside &amp; out</li>
+            </ul>
+            <table class="price-table">
+              <tr><th>Vehicle</th><th>Price</th><th>Time</th></tr>
+              <tr><td>Sedan / Coupe</td><td>$130</td><td>90 min</td></tr>
+              <tr><td>Mid-Size SUV / Truck</td><td>$160</td><td>2 hrs</td></tr>
+              <tr><td>Full-Size / 3rd Row</td><td>$200</td><td>2.5 hrs</td></tr>
+            </table>
+            <a class="btn" href="#booking">Book Stage 1</a>
+          </div>
+
+          <div class="svc">
+            <div class="svc-tag">Bundle · 3–4 hrs</div>
+            <h3>Stage 2 Detail Package</h3>
+            <p class="svc-desc">Deep clean &amp; protect for heavily soiled vehicles or seasonal resets.</p>
+            <ul>
+              <li>Stage 2 exterior: decon, clay, 6-month coating</li>
+              <li>Complete interior deep clean</li>
+              <li>Spot extraction &amp; leather conditioning</li>
+              <li>Wheel &amp; tire polish</li>
+              <li>Streak-free glass inside &amp; out</li>
+            </ul>
+            <table class="price-table">
+              <tr><th>Vehicle</th><th>Price</th><th>Time</th></tr>
+              <tr><td>Sedan / Coupe</td><td>$230</td><td>3 hrs</td></tr>
+              <tr><td>Mid-Size SUV / Truck</td><td>$270</td><td>3.5 hrs</td></tr>
+              <tr><td>Full-Size / 3rd Row</td><td>$320</td><td>4 hrs</td></tr>
+            </table>
+            <a class="btn" href="#booking">Book Stage 2</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab="addons">
+        <div class="group-head" style="margin-top:0">Enhance Any Detail</div>
+        <p class="sec-sub" style="margin-bottom:20px">Upgrade any detail or book standalone. Prices shown are starting points.</p>
+        <div class="area-list" style="margin-bottom:20px">
+          <span class="chip">Headlight restoration — $50</span>
+          <span class="chip">Plastic trim restoration — $40</span>
+          <span class="chip">Engine bay detail — $50</span>
+          <span class="chip">Odor / HVAC treatment — $50</span>
+          <span class="chip">Pet hair removal — $25</span>
+        </div>
+        <p class="sec-sub" style="font-size:13px">Heavy staining, excessive pet hair, or biohazard cleanup may require an additional charge — we'll confirm before starting.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">The Work</div>
+      <h2>Recent Details</h2>
+      <p class="sec-sub">A look at what leaves our hands. Follow <a href="https://www.instagram.com/ciifautodetails" target="_blank" rel="noopener" style="text-decoration:underline">@ciifautodetails</a> for the latest.</p>
+    </div>
+    <!-- Instagram feed via Behold — auto-updates with every @ciifautodetails post -->
+    <behold-widget feed-id="JxmKFEI37EJnrYVkLbH1"></behold-widget>
+    <script>
+      (() => {
+        if(window.__bhldScript)return;window.__bhldScript=true;
+        const d=document,s=d.createElement("script");s.type="module";
+        s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
+      })();
+    </script>
+  </div>
+</section>
+
+<section id="area">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Coverage</div>
+      <h2>Service Area</h2>
+      <p class="sec-sub">Based in Clarksville — we travel to you. If you're just outside these areas, reach out; we'll confirm before booking.</p>
+    </div>
+    <div class="area-list">
+      <span class="chip home">Clarksville</span>
+      <span class="chip">Fort Campbell</span>
+      <span class="chip">Oak Grove</span>
+      <span class="chip">Sango</span>
+      <span class="chip">St. Bethlehem</span>
+      <span class="chip">Woodlawn</span>
+      <span class="chip">Adams</span>
+      <span class="chip">Surrounding Areas</span>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Questions</div>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Do I need to provide water or power?</summary>
+        <p>Yes — I need access to water and a standard outlet within about 50 feet of the vehicle. Just make sure the car is accessible with reasonable space to work around it.</p>
+      </details>
+      <details>
+        <summary>How long does a detail take?</summary>
+        <p>Exterior washes run 45–105 minutes depending on stage and vehicle size. Interior Refresh runs 75–105 minutes. Stage 1 Package runs 1.5–2.5 hours, Stage 2 Package runs 3–4 hours. Paint correction and ceramic coating can take a full day — we'll confirm a time window when you book.</p>
+      </details>
+      <details>
+        <summary>How do I pay?</summary>
+        <p>Through Square — card, tap-to-pay, or invoice after the service. Deposits may apply for Stage 2 and specialty work.</p>
+      </details>
+      <details>
+        <summary>What's the best way to contact you?</summary>
+        <p>Text or email, please — we get flooded with spam calls, so texting is the fastest way to reach a real human. Reach us at <a href="sms:9315611979" style="text-decoration:underline">931-561-1979</a> or <a href="mailto:ciifautodetails@gmail.com" style="text-decoration:underline">ciifautodetails@gmail.com</a>.</p>
+      </details>
+      <details>
+        <summary>Do you detail in bad weather?</summary>
+        <p>Interior work can usually proceed in light weather. For exterior services we may reschedule in rain or freezing temps — we'll confirm the day before.</p>
+      </details>
+      <details>
+        <summary>How is ceramic coating priced?</summary>
+        <p>By the vehicle. Size, paint condition, and prep work all change the job — send us photos and details for an accurate quote.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="wrap">
+    <div class="book-box">
+      <div class="kicker" style="text-align:center">Book Now</div>
+      <h2>Schedule Your Detail</h2>
+      <p>Pick a package, pick a time, and we show up. Booking handled securely through Square.</p>
+
+      <div class="book-actions">
+        <a class="btn" id="bookBtn" href="#booking">Open Booking Calendar →</a>
+        <a class="btn ghost" href="sms:9315611979">Text 931-561-1979</a>
+      </div>
+
+      <!-- Start Square Appointments Embed Code -->
+      <div id="square-widget" style="margin-top:36px;min-height:200px">
+        <script src='https://square.site/appointments/buyer/widget/y2u2sb9au6o1pi/LT4NQQ4M7SQ69.js'></script>
+      </div>
+      <!-- End Square Appointments Embed Code -->
+
+      <div class="contact-alt">
+        Prefer email? <a href="mailto:ciifautodetails@gmail.com">ciifautodetails@gmail.com</a>
+        &nbsp;·&nbsp; Serving Clarksville, TN &amp; surrounding areas
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="logo-transparent.png" alt="" style="height:20px;opacity:.85">
+      © 2026 CIIF Auto Details
+    </div>
+    <div>Clarksville, TN · Mobile Detailing</div>
+    <div><a href="https://www.instagram.com/ciifautodetails" target="_blank" rel="noopener">@ciifautodetails</a></div>
+  </div>
+</footer>
+
+<script>
+/* ---- CONFIG ---- */
+var BOOKING_URL = "https://book.squareup.com/appointments/y2u2sb9au6o1pi/location/LT4NQQ4M7SQ69/services";
+var BOOKING_BTN = document.getElementById("bookBtn");
+
+if (BOOKING_URL) {
+  BOOKING_BTN.href = BOOKING_URL;
+  BOOKING_BTN.target = "_blank";
+  BOOKING_BTN.rel = "noopener";
+} else {
+  /* fallback until the Square link is wired in */
+  BOOKING_BTN.href = "sms:9315611979";
+}
+
+/* ---- SERVICE TABS ---- */
+document.querySelectorAll('.tab-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var tab = btn.dataset.tab;
+    document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
+    document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});
+    btn.classList.add('active');
+    var panel = document.querySelector('.tab-panel[data-tab="' + tab + '"]');
+    if(panel) panel.classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
