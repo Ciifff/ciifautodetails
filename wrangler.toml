@@ -1,0 +1,8 @@
+name = "ciifautodetails"
+compatibility_date = "2025-11-01"
+
+# Static site — no Worker script needed.
+# Deploy: npx wrangler deploy
+[assets]
+directory = "./"
+not_found_handling = "404-page"
