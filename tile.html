@@ -33,15 +33,20 @@ h2{
   filter:drop-shadow(0 2px 3px rgba(0,0,0,.6));
 }
 .slash{
-  position:absolute;left:50%;bottom:44px;transform:translateX(-50%);
-  display:flex;gap:10px;z-index:2;
+  position:absolute;left:50%;bottom:46px;transform:translateX(-50%);
+  display:flex;gap:9px;align-items:flex-end;z-index:2;
 }
 .slash i{
-  display:block;width:12px;height:30px;
-  transform:skewX(-24deg);
-  background:linear-gradient(180deg,#e8eaec,#a9adb3);
+  display:block;width:11px;
+  transform:skewX(-28deg);
+  background:linear-gradient(180deg,#f0f2f4,#9ba0a6);
   box-shadow:0 2px 4px rgba(0,0,0,.6);
 }
+.slash i:nth-child(1){height:12px}
+.slash i:nth-child(2){height:19px}
+.slash i:nth-child(3){height:26px}
+.slash i:nth-child(4){height:33px}
+.slash i:nth-child(5){height:40px}
 </style>
 </head>
 <body>
@@ -49,7 +54,7 @@ h2{
   <h1 id="t"></h1>
   <h2 id="s"></h2>
 </div>
-<div class="slash"><i></i><i></i></div>
+<div class="slash"><i></i><i></i><i></i><i></i><i></i></div>
 <script>
 var P = {
   s1: ['STAGE 1', 'EXTERIOR WASH'],
