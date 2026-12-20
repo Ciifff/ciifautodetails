@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+@font-face{font-family:'Space Grotesk';src:local('Space Grotesk')}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0a0b;--bg2:#0f1012;--line:#232529;
+  --text:#eceeef;--muted:#8b8e94;--silver:#cfd3d8;--accent-dim:#84878d;
+  --metal:linear-gradient(180deg,#f4f5f6 0%,#cfd3d8 45%,#a8acb2 55%,#e2e4e7 100%);
+}
+body{
+  width:1080px;height:1350px;overflow:hidden;
+  background:var(--bg);color:var(--text);
+  font-family:'Space Grotesk','Segoe UI',system-ui,sans-serif;
+  display:flex;flex-direction:column;
+  position:relative;
+}
+body::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 65% 45% at 78% 12%,rgba(200,204,209,.07),transparent 60%),
+    repeating-linear-gradient(115deg,transparent 0 130px,rgba(200,204,209,.018) 130px 132px);
+}
+.frame{
+  position:relative;flex:1;display:flex;flex-direction:column;
+  padding:60px 72px;border:1px solid var(--line);margin:32px;
+}
+.kicker{
+  font-family:'Courier New',monospace;font-size:23px;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--accent-dim);white-space:nowrap;
+  display:flex;align-items:center;gap:22px;
+}
+.kicker::before{
+  content:"";width:56px;height:20px;
+  background:repeating-linear-gradient(115deg,var(--accent-dim) 0 6px,transparent 6px 14px);
+  opacity:.7;
+}
+.logo-row{display:flex;align-items:center;margin-top:32px}
+.logo-row img{height:86px}
+h1{
+  margin-top:44px;font-size:86px;line-height:1.02;font-weight:400;
+  text-transform:uppercase;letter-spacing:.03em;
+}
+h1 .thin{color:var(--accent-dim);font-weight:300}
+.sub{color:var(--muted);font-size:29px;margin-top:24px;max-width:34ch;line-height:1.4}
+.menu{
+  margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 56px;
+}
+.item{
+  display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+  padding:18px 0;border-bottom:1px solid var(--line);
+}
+.item .n{font-size:26px;text-transform:uppercase;letter-spacing:.06em}
+.item .p{font-family:'Courier New',monospace;font-size:26px;font-weight:700;white-space:nowrap}
+.item .p span{color:var(--accent-dim);font-size:19px;font-weight:400}
+.bottom{
+  margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:40px;
+}
+.contact{display:flex;flex-direction:column;gap:14px}
+.contact .big{font-family:'Courier New',monospace;font-size:40px;font-weight:700;letter-spacing:.02em}
+.contact .row{color:var(--muted);font-size:24px;letter-spacing:.04em}
+.contact .row b{color:var(--silver);font-weight:600}
+.qr{
+  background:#fff;padding:18px;border:1px solid var(--line);
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.qr img{width:216px;height:216px;display:block}
+.qr .cap{
+  font-family:'Courier New',monospace;font-size:17px;letter-spacing:.22em;
+  color:#0a0a0b;text-transform:uppercase;font-weight:700;
+}
+.badge{
+  display:inline-block;margin-top:28px;
+  font-family:'Courier New',monospace;font-size:20px;letter-spacing:.2em;
+  text-transform:uppercase;color:#0a0a0b;background:var(--metal);
+  padding:12px 28px;font-weight:700;
+}
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="kicker">Mobile Detailing · Clarksville, TN</div>
+  <div class="logo-row">
+    <img src="logo-transparent.png" alt="CIIF Auto Details">
+  </div>
+  <h1>I come to you.<br><span class="thin">Your car leaves better.</span></h1>
+  <p class="sub">Professional detailing at your driveway. Exterior washes, interior deep cleans, paint correction &amp; ceramic protection.</p>
+  <div class="menu">
+    <div class="item"><span class="n">Exterior Wash</span><span class="p"><span>from</span> $55</span></div>
+    <div class="item"><span class="n">Interior Refresh</span><span class="p"><span>from</span> $120</span></div>
+    <div class="item"><span class="n">Stage 1 Package</span><span class="p"><span>from</span> $130</span></div>
+    <div class="item"><span class="n">Stage 2 Package</span><span class="p"><span>from</span> $230</span></div>
+  </div>
+  <div class="badge">Book online or text</div>
+  <div class="bottom">
+    <div class="contact">
+      <div class="big">931-561-1979</div>
+      <div class="row"><b>@ciifautodetails</b> &nbsp;·&nbsp; ciifautodetails.com</div>
+      <div class="row">Clarksville · Fort Campbell · Oak Grove · Sango · Woodlawn · Adams</div>
+    </div>
+    <div class="qr">
+      <img src="qr.png" alt="QR code to ciifautodetails.com">
+      <div class="cap">Scan to book</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
