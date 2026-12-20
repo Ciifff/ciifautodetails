@@ -33,14 +33,20 @@ body{
   filter:brightness(.72) saturate(.9);
 }
 .band-cap{
-  position:absolute;left:0;right:7%;top:36%;z-index:2;
-  transform:rotate(-4deg);
-  font-family:'Courier New',monospace;font-size:24px;letter-spacing:.34em;
-  text-transform:uppercase;text-align:right;font-weight:700;
-  color:rgba(255,255,255,.55);
-  mix-blend-mode:overlay;
-  text-shadow:0 1px 2px rgba(255,255,255,.25),0 -1px 2px rgba(0,0,0,.55);
+  position:absolute;left:0;right:0;top:36.8%;z-index:2;
+  font-family:'Courier New',monospace;font-size:33px;letter-spacing:.18em;
+  text-transform:uppercase;text-align:center;font-weight:700;
   white-space:nowrap;
+  /* letters filled with the same hood photo -> looks painted on */
+  background:url('beading.jpg') center 42%/cover no-repeat;
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;
+  -webkit-text-stroke:1.5px rgba(240,244,248,.55);
+  filter:brightness(1.7) contrast(1.15)
+         drop-shadow(0 3px 6px rgba(0,0,0,.55))
+         drop-shadow(0 -1px 2px rgba(255,255,255,.28));
+  /* tilt to match the camera angle of the hood */
+  transform:perspective(900px) rotateX(16deg) rotate(-3deg) scaleY(.92);
 }
 body::before{
   content:"";position:absolute;inset:0;z-index:1;
