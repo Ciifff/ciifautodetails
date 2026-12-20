@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  width:512px;height:512px;overflow:hidden;
+  background:#0a0a0b;color:#eceeef;
+  font-family:'Space Grotesk','Segoe UI',system-ui,sans-serif;
+  position:relative;display:flex;flex-direction:column;justify-content:center;
+  padding:44px;
+}
+body::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 70% 50% at 80% 15%,rgba(200,204,209,.08),transparent 60%),
+    repeating-linear-gradient(115deg,transparent 0 90px,rgba(200,204,209,.03) 90px 92px);
+}
+.frame{position:relative;z-index:2}
+.brand{
+  font-family:'Courier New',monospace;font-size:15px;letter-spacing:.34em;
+  text-transform:uppercase;color:#84878d;display:flex;align-items:center;gap:14px;
+}
+.brand::before{
+  content:"";width:34px;height:12px;
+  background:repeating-linear-gradient(115deg,#84878d 0 4px,transparent 4px 9px);
+  opacity:.8;
+}
+h1{
+  margin-top:26px;font-size:56px;line-height:1.02;font-weight:500;
+  text-transform:uppercase;letter-spacing:.04em;
+}
+h1 .thin{color:#84878d;font-weight:300}
+.tag{
+  margin-top:26px;display:inline-block;
+  font-family:'Courier New',monospace;font-size:16px;letter-spacing:.22em;
+  text-transform:uppercase;color:#0a0a0b;font-weight:700;
+  background:linear-gradient(180deg,#d2d6da 0%,#a9adb3 45%,#84878d 55%,#b8bcc1 100%);
+  padding:10px 20px;
+}
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="brand">CIIF Auto Details</div>
+  <h1 id="t"></h1>
+  <div class="tag" id="tag"></div>
+</div>
+<script>
+var P = {
+  s1: ['STAGE 1<br><span class="thin">EXTERIOR WASH</span>', 'FROM $55'],
+  s2: ['STAGE 2<br><span class="thin">EXTERIOR WASH</span>', 'FROM $75'],
+  s3: ['STAGE 3<br><span class="thin">PAINT CORRECTION</span>', 'BY QUOTE'],
+  interior: ['DEDICATED<br><span class="thin">INTERIOR REFRESH</span>', 'FROM $120'],
+  pkg1: ['STAGE 1<br><span class="thin">DETAIL PACKAGE</span>', 'FROM $130'],
+  pkg2: ['STAGE 2<br><span class="thin">DETAIL PACKAGE</span>', 'FROM $230']
+};
+var key = (location.hash || '#s1').slice(1);
+document.getElementById('t').innerHTML = P[key][0];
+document.getElementById('tag').textContent = P[key][1];
+</script>
+</body>
+</html>
