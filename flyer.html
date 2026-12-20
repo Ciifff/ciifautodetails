@@ -32,22 +32,6 @@ body{
   mask-image:linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);
   filter:brightness(.72) saturate(.9);
 }
-.band-cap{
-  position:absolute;left:0;right:0;top:36.8%;z-index:2;
-  font-family:'Courier New',monospace;font-size:33px;letter-spacing:.18em;
-  text-transform:uppercase;text-align:center;font-weight:700;
-  white-space:nowrap;
-  /* letters filled with the same hood photo -> looks painted on */
-  background:url('beading.jpg') center 42%/cover no-repeat;
-  -webkit-background-clip:text;background-clip:text;
-  color:transparent;
-  -webkit-text-stroke:1.5px rgba(240,244,248,.55);
-  filter:brightness(1.7) contrast(1.15)
-         drop-shadow(0 3px 6px rgba(0,0,0,.55))
-         drop-shadow(0 -1px 2px rgba(255,255,255,.28));
-  /* tilt to match the camera angle of the hood */
-  transform:perspective(900px) rotateX(16deg) rotate(-3deg) scaleY(.92);
-}
 body::before{
   content:"";position:absolute;inset:0;z-index:1;
   background:
@@ -117,7 +101,7 @@ h1{text-shadow:0 2px 30px rgba(10,10,11,.8)}
 <body>
 <div class="bg-blur"></div>
 <div class="bg-reveal"></div>
-<div class="band-cap">Stage 1 result — live beads</div>
+
 <div class="frame">
   <div class="kicker">Mobile Detailing · Clarksville, TN</div>
   <div class="logo-row">
