@@ -33,12 +33,14 @@ body{
   filter:brightness(.72) saturate(.9);
 }
 .band-cap{
-  position:absolute;right:9%;top:38.6%;z-index:2;
+  position:absolute;left:0;right:7%;top:36%;z-index:2;
   transform:rotate(-4deg);
-  font-family:'Courier New',monospace;font-size:15px;letter-spacing:.24em;
-  text-transform:uppercase;color:rgba(207,211,216,.9);
-  background:rgba(10,10,11,.55);padding:7px 14px;
-  border:1px solid rgba(200,204,209,.25);
+  font-family:'Courier New',monospace;font-size:24px;letter-spacing:.34em;
+  text-transform:uppercase;text-align:right;font-weight:700;
+  color:rgba(255,255,255,.55);
+  mix-blend-mode:overlay;
+  text-shadow:0 1px 2px rgba(255,255,255,.25),0 -1px 2px rgba(0,0,0,.55);
+  white-space:nowrap;
 }
 body::before{
   content:"";position:absolute;inset:0;z-index:1;
