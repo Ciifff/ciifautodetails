@@ -17,14 +17,29 @@ body{
   display:flex;flex-direction:column;
   position:relative;
 }
+/* blurred + darkened car photo behind everything */
+.bg-blur{
+  position:absolute;inset:-40px;
+  background:url('beading.jpg') center/cover no-repeat;
+  filter:blur(14px) brightness(.32) saturate(.85);
+}
+/* crisp horizontal "split" revealing the photo */
+.bg-reveal{
+  position:absolute;left:0;right:0;top:29%;height:14%;
+  background:url('beading.jpg') center 42%/cover no-repeat;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);
+  mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);
+  filter:brightness(.6) saturate(.85);
+}
 body::before{
-  content:"";position:absolute;inset:0;
+  content:"";position:absolute;inset:0;z-index:1;
   background:
+    linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 30%,rgba(10,10,11,.15) 60%,rgba(10,10,11,.78) 100%),
     radial-gradient(ellipse 65% 45% at 78% 12%,rgba(200,204,209,.07),transparent 60%),
     repeating-linear-gradient(115deg,transparent 0 130px,rgba(200,204,209,.018) 130px 132px);
 }
 .frame{
-  position:relative;flex:1;display:flex;flex-direction:column;
+  position:relative;z-index:2;flex:1;display:flex;flex-direction:column;
   padding:60px 72px;border:1px solid var(--line);margin:32px;
 }
 .kicker{
@@ -44,6 +59,7 @@ h1{
   text-transform:uppercase;letter-spacing:.03em;
 }
 h1 .thin{color:var(--accent-dim);font-weight:300}
+h1{text-shadow:0 2px 30px rgba(10,10,11,.8)}
 .sub{color:var(--muted);font-size:29px;margin-top:24px;max-width:34ch;line-height:1.4}
 .menu{
   margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 56px;
@@ -80,6 +96,8 @@ h1 .thin{color:var(--accent-dim);font-weight:300}
 </style>
 </head>
 <body>
+<div class="bg-blur"></div>
+<div class="bg-reveal"></div>
 <div class="frame">
   <div class="kicker">Mobile Detailing · Clarksville, TN</div>
   <div class="logo-row">
