@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CIIF Auto Details — Mobile Detailing | Clarksville, TN</title>
-<link rel="icon" type="image/png" href="logo.png">
+<link rel="icon" type="image/png" href="favicon.png">
 <meta name="description" content="Mobile auto detailing in Clarksville, TN and surrounding areas. I come to you. Exterior washes, interior restoration, ceramic protection.">
 <link rel="canonical" href="https://ciifautodetails.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ciifautodetails.com/">
 <meta property="og:title" content="CIIF Auto Details — Mobile Detailing | Clarksville, TN">
 <meta property="og:description" content="Mobile detailing that comes to you. Exterior washes, interior restoration, and ceramic protection in Clarksville, TN & surrounding areas.">
-<meta property="og:image" content="https://ciifautodetails.com/logo.png">
+<meta property="og:image" content="https://ciifautodetails.com/logo-og.jpg">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {
@@ -293,6 +293,20 @@ footer{
   }
   .nav-links.open{display:flex}
   .hamb{display:block}
+}
+
+/* ---------- STICKY MOBILE CTA ---------- */
+.mobile-cta{
+  display:none;position:fixed;bottom:0;left:0;right:0;z-index:100;
+  background:rgba(10,10,11,.92);backdrop-filter:blur(12px);
+  border-top:1px solid var(--line);
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  gap:10px;
+}
+.mobile-cta .btn{flex:1;justify-content:center;padding:11px 10px;font-size:10px}
+@media(max-width:720px){
+  .mobile-cta{display:flex}
+  body{padding-bottom:62px}
 }
 </style>
 </head>
@@ -613,6 +627,11 @@ footer{
     </div>
   </div>
 </section>
+
+<div class="mobile-cta">
+  <a class="btn ghost" href="sms:9315611979">Text 931-561-1979</a>
+  <a class="btn" href="#booking">Book a Detail</a>
+</div>
 
 <footer>
   <div class="wrap foot-inner">
