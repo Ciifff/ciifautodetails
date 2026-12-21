@@ -6,63 +6,60 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{
   width:512px;height:512px;overflow:hidden;
-  background:#0a0a0b;
+  background:#141518;
   font-family:'Segoe UI',Arial,sans-serif;
   position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;
 }
 body::before{
   content:"";position:absolute;inset:0;
   background:
-    radial-gradient(ellipse 90% 60% at 50% 30%,rgba(200,204,209,.09),transparent 65%),
-    repeating-linear-gradient(115deg,rgba(255,255,255,.022) 0 2px,transparent 2px 5px),
-    repeating-linear-gradient(115deg,rgba(0,0,0,.25) 0 7px,transparent 7px 14px);
+    radial-gradient(ellipse 80% 55% at 50% 42%,rgba(200,204,209,.07),transparent 65%);
 }
-.frame{position:relative;z-index:2;text-align:center;padding:0 36px}
+.frame{position:relative;z-index:2;text-align:center;padding:0 30px}
+.mark{
+  display:flex;align-items:center;justify-content:center;gap:16px;
+}
+.bars{
+  display:flex;gap:8px;align-items:center;
+}
+.bars i{
+  display:block;width:10px;height:64px;
+  transform:skewX(-24deg);
+  background:linear-gradient(180deg,#f4f5f6 0%,#cfd3d8 40%,#8b8e94 55%,#dfe2e6 100%);
+  box-shadow:0 2px 4px rgba(0,0,0,.6);
+}
 h1{
-  font-size:88px;line-height:.95;font-weight:900;font-style:italic;
+  font-size:96px;line-height:.95;font-weight:900;font-style:italic;
   text-transform:uppercase;letter-spacing:.01em;
-  background:linear-gradient(180deg,#f4f5f6 0%,#cfd3d8 40%,#8b8e94 52%,#dfe2e6 100%);
+  background:linear-gradient(180deg,#f7f8f9 0%,#d4d7db 38%,#83868c 52%,#e6e9ec 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 3px 4px rgba(0,0,0,.6));
+  filter:drop-shadow(0 3px 4px rgba(0,0,0,.65));
 }
 h2{
-  margin-top:14px;font-size:44px;line-height:1;font-weight:700;font-style:italic;
-  text-transform:uppercase;letter-spacing:.02em;
-  background:linear-gradient(180deg,#c9ccd1 0%,#9ba0a6 50%,#c3c7cc 100%);
+  margin-top:18px;font-size:24px;line-height:1;font-weight:600;white-space:nowrap;
+  text-transform:uppercase;letter-spacing:.22em;
+  background:linear-gradient(180deg,#d4d7db 0%,#a4a8ae 50%,#c9ccd1 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
   filter:drop-shadow(0 2px 3px rgba(0,0,0,.6));
 }
-.slash{
-  position:absolute;left:50%;bottom:46px;transform:translateX(-50%);
-  display:flex;gap:9px;align-items:flex-end;z-index:2;
-}
-.slash i{
-  display:block;width:11px;
-  transform:skewX(-28deg);
-  background:linear-gradient(180deg,#f0f2f4,#9ba0a6);
-  box-shadow:0 2px 4px rgba(0,0,0,.6);
-}
-.slash i:nth-child(1){height:12px}
-.slash i:nth-child(2){height:19px}
-.slash i:nth-child(3){height:26px}
-.slash i:nth-child(4){height:33px}
-.slash i:nth-child(5){height:40px}
 </style>
 </head>
 <body>
 <div class="frame">
-  <h1 id="t"></h1>
+  <div class="mark">
+    <div class="bars"><i></i><i></i><i></i></div>
+    <h1 id="t"></h1>
+  </div>
   <h2 id="s"></h2>
 </div>
-<div class="slash"><i></i><i></i><i></i><i></i><i></i></div>
 <script>
 var P = {
-  s1: ['STAGE 1', 'EXTERIOR WASH'],
-  s2: ['STAGE 2', 'EXTERIOR WASH'],
-  s3: ['STAGE 3', 'PAINT CORRECTION'],
-  interior: ['INTERIOR', 'REFRESH'],
-  pkg1: ['STAGE 1', 'DETAIL PACKAGE'],
-  pkg2: ['STAGE 2', 'DEEP CLEAN & PROTECT']
+  s1: ['S1', 'EXTERIOR WASH'],
+  s2: ['S2', 'EXTERIOR WASH'],
+  s3: ['S3', 'PAINT CORRECTION'],
+  interior: ['IR', 'INTERIOR REFRESH'],
+  pkg1: ['P1', 'DETAIL PACKAGE'],
+  pkg2: ['P2', 'DEEP CLEAN & PROTECT']
 };
 var key = (location.hash || '#s1').slice(1);
 document.getElementById('t').textContent = P[key][0];
