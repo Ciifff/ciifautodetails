@@ -59,7 +59,10 @@ var P = {
   s3: ['S3', 'PAINT CORRECTION'],
   interior: ['IR', 'INTERIOR REFRESH'],
   pkg1: ['P1', 'DETAIL PACKAGE'],
-  pkg2: ['P2', 'DEEP CLEAN & PROTECT']
+  pkg2: ['P2', 'DEEP CLEAN & PROTECT'],
+  trim: ['TR', 'TRIM RESTORATION'],
+  headlight: ['HL', 'HEADLIGHT RESTORATION'],
+  engine: ['EB', 'ENGINE BAY DETAIL']
 };
 var key = (location.hash || '#s1').slice(1);
 document.getElementById('t').textContent = P[key][0];
